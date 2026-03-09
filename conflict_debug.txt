@@ -1,0 +1,24 @@
+Checking conflict for subject 2001, schedule: MWF 11:00-12:00
+Parts: ['MWF', '11:00-12:00'], Length: 2
+New: days=MWF, start=1100, end=1200
+Comparing with: MWF 11:35-12:35 (days=MWF, start=1135, end=1235)
+Day overlap: True
+Time conflict check: new_end(1200) <= enrolled_start(1135) = False
+Time conflict check: new_start(1100) >= enrolled_end(1235) = False
+Time conflict result: True
+Checking conflict for subject 2001, schedule: MWF 11:00-12:00
+Parts: ['MWF', '11:00-12:00'], Length: 2
+New: days=MWF, start=1100, end=1200
+Comparing with: MWF 11:35-12:35 (days=MWF, start=1135, end=1235)
+Day overlap: True
+Time conflict check: new_end(1200) <= enrolled_start(1135) = False
+Time conflict check: new_start(1100) >= enrolled_end(1235) = False
+Time conflict result: True
+Checking conflict for subject 2001, schedule: MWF 11:00-12:00
+Parts: ['MWF', '11:00-12:00'], Length: 2
+New: days=MWF, start=1100, end=1200
+Comparing with: MWF 11:35-12:35 (days=MWF, start=1135, end=1235)
+Day overlap: True
+Time conflict check: new_end(1200) <= enrolled_start(1135) = False
+Time conflict check: new_start(1100) >= enrolled_end(1235) = False
+Time conflict result: True

@@ -1,0 +1,2059 @@
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000a, action=login
+Login successful for 1000a
+Role: student
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000b, action=login
+Login successful for 3000b
+Role: teacher
+Cookie string from environment: 'session_user=3000b; session_role=teacher'
+session_user: 3000b
+session_role: teacher
+action: 
+
+Available databases for 3000b: ['2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=3000b; session_role=teacher'
+session_user: 3000b
+session_role: teacher
+action: continue
+
+Cookie string from environment: 'session_user=3000b; session_role=teacher; session_db=2ndsem_sy2026_2027'
+session_user: 3000b
+session_role: teacher
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000a, action=login
+Login successful for 1000a
+Role: student
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000a, action=login
+Login successful for 1000a
+Role: student
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=1stsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000b, action=login
+Login successful for 3000b
+Role: teacher
+Cookie string from environment: 'session_user=3000b; session_role=teacher'
+session_user: 3000b
+session_role: teacher
+action: 
+
+Available databases for 3000b: ['2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=3000b; session_role=teacher'
+session_user: 3000b
+session_role: teacher
+action: continue
+
+Cookie string from environment: 'session_user=3000b; session_role=teacher; session_db=2ndsem_sy2026_2027'
+session_user: 3000b
+session_role: teacher
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000a, action=login
+Login successful for 1000a
+Role: student
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000b, action=login
+Login successful for 3000b
+Role: teacher
+Cookie string from environment: 'session_user=3000b; session_role=teacher'
+session_user: 3000b
+session_role: teacher
+action: 
+
+Available databases for 3000b: ['2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=3000b; session_role=teacher'
+session_user: 3000b
+session_role: teacher
+action: continue
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000a, action=login
+Login successful for 1000a
+Role: student
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000b, action=login
+Login successful for 3000b
+Role: teacher
+Cookie string from environment: 'session_user=3000b; session_role=teacher'
+session_user: 3000b
+session_role: teacher
+action: 
+
+Available databases for 3000b: ['2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=3000b; session_role=teacher'
+session_user: 3000b
+session_role: teacher
+action: continue
+
+Cookie string from environment: 'session_user=3000b; session_role=teacher; session_db=2ndsem_sy2026_2027'
+session_user: 3000b
+session_role: teacher
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000b, action=login
+Login successful for 3000b
+Role: teacher
+Cookie string from environment: 'session_user=3000b; session_role=teacher'
+session_user: 3000b
+session_role: teacher
+action: 
+
+Available databases for 3000b: ['2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=3000b; session_role=teacher'
+session_user: 3000b
+session_role: teacher
+action: continue
+
+Cookie string from environment: 'session_user=3000b; session_role=teacher; session_db=2ndsem_sy2026_2027'
+session_user: 3000b
+session_role: teacher
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000a, action=login
+Login successful for 1000a
+Role: student
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000a, action=login
+Login successful for 1000a
+Role: student
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=1stsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000bbb, action=login
+Login failed for 3000bbb: 1045 (28000): Access denied for user '3000bbb'@'localhost' (using password: YES)
+Login failed for 3000bbb
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000aaa, action=login
+Login failed for 3000aaa: 1045 (28000): Access denied for user '3000aaa'@'localhost' (using password: YES)
+Login failed for 3000aaa
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000aaa, action=login
+Login failed for 3000aaa: 1045 (28000): Access denied for user '3000aaa'@'localhost' (using password: YES)
+Login failed for 3000aaa
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000aaa, action=login
+Login failed for 3000aaa: 1045 (28000): Access denied for user '3000aaa'@'localhost' (using password: YES)
+Login failed for 3000aaa
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000a, action=login
+Login failed for 3000a: 1045 (28000): Access denied for user '3000a'@'localhost' (using password: YES)
+Login failed for 3000a
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000a, action=login
+Login failed for 3000a: 1045 (28000): Access denied for user '3000a'@'localhost' (using password: YES)
+Login failed for 3000a
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000a, action=login
+Login failed for 3000a: 1045 (28000): Access denied for user '3000a'@'localhost' (using password: YES)
+Login failed for 3000a
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000a, action=login
+Login successful for 1000a
+Role: student
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=1stsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000aaa, action=login
+Login successful for 3000aaa
+Role: teacher
+Cookie string from environment: 'session_user=3000aaa; session_role=teacher'
+session_user: 3000aaa
+session_role: teacher
+action: 
+
+Available databases for 3000aaa: ['1stsem_sy2026_2027']
+Cookie string from environment: 'session_user=3000aaa; session_role=teacher'
+session_user: 3000aaa
+session_role: teacher
+action: continue
+
+Cookie string from environment: 'session_user=3000aaa; session_role=teacher; session_db=1stsem_sy2026_2027'
+session_user: 3000aaa
+session_role: teacher
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000a, action=login
+Login failed for 1000a: 1045 (28000): Access denied for user '1000a'@'localhost' (using password: YES)
+Login failed for 1000a
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000a, action=login
+Login successful for 1000a
+Role: student
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000a, action=login
+Login successful for 1000a
+Role: student
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: 
+
+Available databases for 1000a: ['1stsem_sy2026_2027']
+Cookie string from environment: 'session_user=1000a; session_role=student'
+session_user: 1000a
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1000a; session_role=student; session_db=1stsem_sy2026_2027'
+session_user: 1000a
+session_role: student
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000aaa, action=login
+Login successful for 3000aaa
+Role: teacher
+Cookie string from environment: 'session_user=3000aaa; session_role=teacher'
+session_user: 3000aaa
+session_role: teacher
+action: 
+
+Available databases for 3000aaa: ['1stsem_sy2026_2027']
+Cookie string from environment: 'session_user=3000aaa; session_role=teacher'
+session_user: 3000aaa
+session_role: teacher
+action: continue
+
+Cookie string from environment: 'session_user=3000aaa; session_role=teacher; session_db=1stsem_sy2026_2027'
+session_user: 3000aaa
+session_role: teacher
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=summer_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000j, action=login
+Login successful for 1000j
+Role: None
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000j, action=login
+Login successful for 1000j
+Role: None
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000j, action=login
+Login successful for 1000j
+Role: None
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=3000j, action=login
+Login successful for 3000j
+Role: None
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000j, action=login
+Login successful for 1000j
+Role: student
+Cookie string from environment: 'session_user=1000j; session_role=student'
+session_user: 1000j
+session_role: student
+action: 
+
+Available databases for 1000j: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=1000j; session_role=student'
+session_user: 1000j
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=summer_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1002d, action=login
+Login successful for 1002d
+Role: student
+Cookie string from environment: 'session_user=1002d; session_role=student'
+session_user: 1002d
+session_role: student
+action: 
+
+Available databases for 1002d: ['2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=1002d; session_role=student'
+session_user: 1002d
+session_role: student
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=summer_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1002d, action=login
+Login successful for 1002d
+Role: student
+Cookie string from environment: 'session_user=1002d; session_role=student'
+session_user: 1002d
+session_role: student
+action: 
+
+Available databases for 1002d: ['2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=1002d; session_role=student'
+session_user: 1002d
+session_role: student
+action: 
+
+Available databases for 1002d: ['2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=1002d; session_role=student'
+session_user: 1002d
+session_role: student
+action: continue
+
+Cookie string from environment: 'session_user=1002d; session_role=student; session_db=2ndsem_sy2026_2027'
+session_user: 1002d
+session_role: student
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=2ndsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=summer_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000k, action=login
+Login successful for 1000k
+Role: student
+Cookie string from environment: 'session_user=1000k; session_role=student'
+session_user: 1000k
+session_role: student
+action: 
+
+Available databases for 1000k: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=1000k; session_role=student'
+session_user: 1000k
+session_role: student
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000k, action=login
+Login successful for 1000k
+Role: student
+Cookie string from environment: 'session_user=1000k; session_role=student'
+session_user: 1000k
+session_role: student
+action: 
+
+Available databases for 1000k: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=root, action=login
+Login successful for root
+Role: root
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: 
+
+Available databases for root: ['1stsem_sy2026_2027', '2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=root; session_role=root'
+session_user: root
+session_role: root
+action: continue
+
+Cookie string from environment: 'session_user=root; session_role=root; session_db=1stsem_sy2026_2027'
+session_user: root
+session_role: root
+action: logout
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: 
+
+Cookie string from environment: ''
+session_user: None
+session_role: None
+action: login
+
+Login attempt: username=1000k, action=login
+Login successful for 1000k
+Role: student
+Cookie string from environment: 'session_user=1000k; session_role=student'
+session_user: 1000k
+session_role: student
+action: 
+
+Available databases for 1000k: ['2ndsem_sy2026_2027', 'summer_sy2026_2027']
+Cookie string from environment: 'session_user=1000k; session_role=student'
+session_user: 1000k
+session_role: student
+action: continue
+
